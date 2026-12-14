@@ -1,0 +1,44 @@
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1600    158.986983/s
+    checks_succeeded...: 100.00% 1600 out of 1600
+    checks_failed......: 0.00%   0 out of 1600
+
+    ✓ 200 OK
+    ✓ HTML
+    ✓ Быстрее секунды
+    ✓ Заголовок TechCampus
+    ✓ Мониторинг и цифры
+    ✓ Тариф Про
+    ✓ Пять сервисов
+    ✓ Поле почты
+
+    HTTP
+    http_req_duration..............: avg=3.98ms min=265µs med=3.18ms max=15.46ms p(90)=7.53ms p(95)=11.17ms
+      { expected_response:true }...: avg=3.98ms min=265µs med=3.18ms max=15.46ms p(90)=7.53ms p(95)=11.17ms
+    http_req_failed................: 0.00%  0 out of 200
+    http_reqs......................: 200    19.873373/s
+
+    EXECUTION
+    iteration_duration.............: avg=1s     min=1s    med=1s     max=1.02s   p(90)=1s     p(95)=1.01s  
+    iterations.....................: 200    19.873373/s
+    vus............................: 20     min=20       max=20
+    vus_max........................: 20     min=20       max=20
+
+    NETWORK
+    data_received..................: 5.3 MB 529 kB/s
+    data_sent......................: 14 kB  1.4 kB/s
+
+
+
