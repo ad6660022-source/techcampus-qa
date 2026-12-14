@@ -1,0 +1,720 @@
+$ k6 run -q -u 1 -i 1 app01.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.282165/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ 200 OK
+    ✓ HTML
+    ✓ Заголовок TechCampus
+
+    HTTP
+    http_req_duration..............: avg=85.89ms min=85.89ms med=85.89ms max=85.89ms p(90)=85.89ms p(95)=85.89ms
+      { expected_response:true }...: avg=85.89ms min=85.89ms med=85.89ms max=85.89ms p(90)=85.89ms p(95)=85.89ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.760722/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.31s   min=1.31s   med=1.31s   max=1.31s   p(90)=1.31s   p(95)=1.31s  
+    iterations.....................: 1      0.760722/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  25 kB/s
+    data_sent......................: 2.0 kB 1.5 kB/s
+
+$ k6 run -q -u 1 -i 1 app02.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.400474/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ 200 OK
+    ✓ Быстрее секунды
+    ✓ Cache-Control
+
+    HTTP
+    http_req_duration..............: avg=86.31ms min=86.31ms med=86.31ms max=86.31ms p(90)=86.31ms p(95)=86.31ms
+      { expected_response:true }...: avg=86.31ms min=86.31ms med=86.31ms max=86.31ms p(90)=86.31ms p(95)=86.31ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.800158/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.24s   min=1.24s   med=1.24s   max=1.24s   p(90)=1.24s   p(95)=1.24s  
+    iterations.....................: 1      0.800158/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app03.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.406525/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Более 3000 байт
+    ✓ TechCampus
+    ✓ PostgreSQL
+
+    HTTP
+    http_req_duration..............: avg=86.22ms min=86.22ms med=86.22ms max=86.22ms p(90)=86.22ms p(95)=86.22ms
+      { expected_response:true }...: avg=86.22ms min=86.22ms med=86.22ms max=86.22ms p(90)=86.22ms p(95)=86.22ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.802175/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.24s   min=1.24s   med=1.24s   max=1.24s   p(90)=1.24s   p(95)=1.24s  
+    iterations.....................: 1      0.802175/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app04.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       1.502888/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ Название сервиса
+    ✓ Год
+
+    HTTP
+    http_req_duration..............: avg=171.72ms min=171.72ms med=171.72ms max=171.72ms p(90)=171.72ms p(95)=171.72ms
+      { expected_response:true }...: avg=171.72ms min=171.72ms med=171.72ms max=171.72ms p(90)=171.72ms p(95)=171.72ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.751444/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.33s    min=1.33s    med=1.33s    max=1.33s    p(90)=1.33s    p(95)=1.33s   
+    iterations.....................: 1      0.751444/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  25 kB/s
+    data_sent......................: 2.0 kB 1.5 kB/s
+
+$ k6 run -q -u 1 -i 1 app05.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 4       3.224163/s
+    checks_succeeded...: 100.00% 4 out of 4
+    checks_failed......: 0.00%   0 out of 4
+
+    ✓ 200 OK
+    ✓ HTML
+    ✓ Без Fatal Error
+    ✓ Без Undefined
+
+    HTTP
+    http_req_duration..............: avg=84.6ms min=84.6ms med=84.6ms max=84.6ms p(90)=84.6ms p(95)=84.6ms
+      { expected_response:true }...: avg=84.6ms min=84.6ms med=84.6ms max=84.6ms p(90)=84.6ms p(95)=84.6ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.806041/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.24s  min=1.24s  med=1.24s  max=1.24s  p(90)=1.24s  p(95)=1.24s 
+    iterations.....................: 1      0.806041/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app06.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       1.571028/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ Один h1
+    ✓ Длина h1
+
+    HTTP
+    http_req_duration..............: avg=89.56ms min=89.56ms med=89.56ms max=89.56ms p(90)=89.56ms p(95)=89.56ms
+      { expected_response:true }...: avg=89.56ms min=89.56ms med=89.56ms max=89.56ms p(90)=89.56ms p(95)=89.56ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.785514/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.27s   min=1.27s   med=1.27s   max=1.27s   p(90)=1.27s   p(95)=1.27s  
+    iterations.....................: 1      0.785514/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  26 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app07.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.410456/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ 200 OK
+    ✓ HTML
+    ✓ Четыре h2
+
+    HTTP
+    http_req_duration..............: avg=91.89ms min=91.89ms med=91.89ms max=91.89ms p(90)=91.89ms p(95)=91.89ms
+      { expected_response:true }...: avg=91.89ms min=91.89ms med=91.89ms max=91.89ms p(90)=91.89ms p(95)=91.89ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.803485/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.24s   min=1.24s   med=1.24s   max=1.24s   p(90)=1.24s   p(95)=1.24s  
+    iterations.....................: 1      0.803485/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app08.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       1.626393/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ Есть API
+    ✓ Есть тарифы
+
+    HTTP
+    http_req_duration..............: avg=72.26ms min=72.26ms med=72.26ms max=72.26ms p(90)=72.26ms p(95)=72.26ms
+      { expected_response:true }...: avg=72.26ms min=72.26ms med=72.26ms max=72.26ms p(90)=72.26ms p(95)=72.26ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.813197/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.22s   min=1.22s   med=1.22s   max=1.22s   p(90)=1.22s   p(95)=1.22s  
+    iterations.....................: 1      0.813197/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app09.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       1.568822/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ Год в заголовке
+    ✓ Есть аудит
+
+    HTTP
+    http_req_duration..............: avg=72.98ms min=72.98ms med=72.98ms max=72.98ms p(90)=72.98ms p(95)=72.98ms
+      { expected_response:true }...: avg=72.98ms min=72.98ms med=72.98ms max=72.98ms p(90)=72.98ms p(95)=72.98ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.784411/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.27s   min=1.27s   med=1.27s   max=1.27s   p(90)=1.27s   p(95)=1.27s  
+    iterations.....................: 1      0.784411/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  26 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app10.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       1.609908/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ Сервисы первыми
+    ✓ Год во втором заголовке
+
+    HTTP
+    http_req_duration..............: avg=75.55ms min=75.55ms med=75.55ms max=75.55ms p(90)=75.55ms p(95)=75.55ms
+      { expected_response:true }...: avg=75.55ms min=75.55ms med=75.55ms max=75.55ms p(90)=75.55ms p(95)=75.55ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.804954/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.24s   min=1.24s   med=1.24s   max=1.24s   p(90)=1.24s   p(95)=1.24s  
+    iterations.....................: 1      0.804954/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app11.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       1.955618/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Один #main-title
+    ✓ Один #start-btn
+    ✓ Один #footer-year
+
+    HTTP
+    http_req_duration..............: avg=70.69ms min=70.69ms med=70.69ms max=70.69ms p(90)=70.69ms p(95)=70.69ms
+      { expected_response:true }...: avg=70.69ms min=70.69ms med=70.69ms max=70.69ms p(90)=70.69ms p(95)=70.69ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.651873/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.53s   min=1.53s   med=1.53s   max=1.53s   p(90)=1.53s   p(95)=1.53s  
+    iterations.....................: 1      0.651873/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  22 kB/s
+    data_sent......................: 2.0 kB 1.3 kB/s
+
+$ k6 run -q -u 1 -i 1 app12.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.251488/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Сайт доступен
+    ✓ Адрес поддержки
+    ✓ Кнопка проверки
+
+    HTTP
+    http_req_duration..............: avg=176.21ms min=176.21ms med=176.21ms max=176.21ms p(90)=176.21ms p(95)=176.21ms
+      { expected_response:true }...: avg=176.21ms min=176.21ms med=176.21ms max=176.21ms p(90)=176.21ms p(95)=176.21ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.750496/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.33s    min=1.33s    med=1.33s    max=1.33s    p(90)=1.33s    p(95)=1.33s   
+    iterations.....................: 1      0.750496/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  25 kB/s
+    data_sent......................: 2.0 kB 1.5 kB/s
+
+$ k6 run -q -u 1 -i 1 app13.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.38657/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Версия указана
+    ✓ Число студентов
+    ✓ Учебный год
+
+    HTTP
+    http_req_duration..............: avg=93.31ms min=93.31ms med=93.31ms max=93.31ms p(90)=93.31ms p(95)=93.31ms
+      { expected_response:true }...: avg=93.31ms min=93.31ms med=93.31ms max=93.31ms p(90)=93.31ms p(95)=93.31ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.795523/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.25s   min=1.25s   med=1.25s   max=1.25s   p(90)=1.25s   p(95)=1.25s  
+    iterations.....................: 1      0.795523/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  26 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app14.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.246097/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Базовый тариф
+    ✓ Тариф Про
+    ✓ Разница цен
+
+    HTTP
+    http_req_duration..............: avg=176.24ms min=176.24ms med=176.24ms max=176.24ms p(90)=176.24ms p(95)=176.24ms
+      { expected_response:true }...: avg=176.24ms min=176.24ms med=176.24ms max=176.24ms p(90)=176.24ms p(95)=176.24ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.748699/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.33s    min=1.33s    med=1.33s    max=1.33s    p(90)=1.33s    p(95)=1.33s   
+    iterations.....................: 1      0.748699/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  25 kB/s
+    data_sent......................: 2.0 kB 1.5 kB/s
+
+$ k6 run -q -u 1 -i 1 app15.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.067659/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Пять сервисов
+    ✓ База данных
+    ✓ Время отклика
+
+    HTTP
+    http_req_duration..............: avg=293.32ms min=293.32ms med=293.32ms max=293.32ms p(90)=293.32ms p(95)=293.32ms
+      { expected_response:true }...: avg=293.32ms min=293.32ms med=293.32ms max=293.32ms p(90)=293.32ms p(95)=293.32ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.68922/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.45s    min=1.45s    med=1.45s    max=1.45s    p(90)=1.45s    p(95)=1.45s   
+    iterations.....................: 1      0.68922/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  23 kB/s
+    data_sent......................: 2.0 kB 1.4 kB/s
+
+$ k6 run -q -u 1 -i 1 app16.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       1.602642/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ Четыре ссылки
+    ✓ Первая ссылка
+
+    HTTP
+    http_req_duration..............: avg=88.16ms min=88.16ms med=88.16ms max=88.16ms p(90)=88.16ms p(95)=88.16ms
+      { expected_response:true }...: avg=88.16ms min=88.16ms med=88.16ms max=88.16ms p(90)=88.16ms p(95)=88.16ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.801321/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.24s   min=1.24s   med=1.24s   max=1.24s   p(90)=1.24s   p(95)=1.24s  
+    iterations.....................: 1      0.801321/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app17.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.448816/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ Поле почты
+    ✓ Тип email
+    ✓ Отправка заявки
+
+    HTTP
+    http_req_duration..............: avg=70.29ms min=70.29ms med=70.29ms max=70.29ms p(90)=70.29ms p(95)=70.29ms
+      { expected_response:true }...: avg=70.29ms min=70.29ms med=70.29ms max=70.29ms p(90)=70.29ms p(95)=70.29ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.816272/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.22s   min=1.22s   med=1.22s   max=1.22s   p(90)=1.22s   p(95)=1.22s  
+    iterations.....................: 1      0.816272/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  27 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app18.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3       2.221092/s
+    checks_succeeded...: 100.00% 3 out of 3
+    checks_failed......: 0.00%   0 out of 3
+
+    ✓ 404 Not Found
+    ✓ Нет ошибки сервера
+    ✓ Быстрее секунды
+
+    HTTP
+    http_req_duration..............: avg=200.86ms min=200.86ms med=200.86ms max=200.86ms p(90)=200.86ms p(95)=200.86ms
+      { expected_response:true }...: avg=200.86ms min=200.86ms med=200.86ms max=200.86ms p(90)=200.86ms p(95)=200.86ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.740364/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.35s    min=1.35s    med=1.35s    max=1.35s    p(90)=1.35s    p(95)=1.35s   
+    iterations.....................: 1      0.740364/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 16 kB  12 kB/s
+    data_sent......................: 1.9 kB 1.4 kB/s
+
+$ k6 run -q -u 1 -i 1 app19.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 4       3.182914/s
+    checks_succeeded...: 100.00% 4 out of 4
+    checks_failed......: 0.00%   0 out of 4
+
+    ✓ 200 OK
+    ✓ HTML
+    ✓ Одна таблица
+    ✓ Заголовок
+
+    HTTP
+    http_req_duration..............: avg=88.72ms min=88.72ms med=88.72ms max=88.72ms p(90)=88.72ms p(95)=88.72ms
+      { expected_response:true }...: avg=88.72ms min=88.72ms med=88.72ms max=88.72ms p(90)=88.72ms p(95)=88.72ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.795729/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.25s   min=1.25s   med=1.25s   max=1.25s   p(90)=1.25s   p(95)=1.25s  
+    iterations.....................: 1      0.795729/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  26 kB/s
+    data_sent......................: 2.0 kB 1.6 kB/s
+
+$ k6 run -q -u 1 -i 1 app20_exam.js
+█ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 8       6.009462/s
+    checks_succeeded...: 100.00% 8 out of 8
+    checks_failed......: 0.00%   0 out of 8
+
+    ✓ 200 OK
+    ✓ HTML
+    ✓ Быстрее секунды
+    ✓ Заголовок TechCampus
+    ✓ Мониторинг и цифры
+    ✓ Тариф Про
+    ✓ Пять сервисов
+    ✓ Поле почты
+
+    HTTP
+    http_req_duration..............: avg=172.22ms min=172.22ms med=172.22ms max=172.22ms p(90)=172.22ms p(95)=172.22ms
+      { expected_response:true }...: avg=172.22ms min=172.22ms med=172.22ms max=172.22ms p(90)=172.22ms p(95)=172.22ms
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 1      0.751183/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.33s    min=1.33s    med=1.33s    max=1.33s    p(90)=1.33s    p(95)=1.33s   
+    iterations.....................: 1      0.751183/s
+    vus............................: 1      min=1      max=1
+    vus_max........................: 1      min=1      max=1
+
+    NETWORK
+    data_received..................: 33 kB  25 kB/s
+    data_sent......................: 2.0 kB 1.5 kB/s
